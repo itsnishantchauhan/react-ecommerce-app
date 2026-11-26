@@ -5,9 +5,8 @@ import Home from "./components/Home"
 import Product from "./components/Product"
 import Layout from './components/Layout'
 
-const App = () => {
-
-  const rout = createBrowserRouter(
+const apiUrl = "https://fakestoreapi.com/products?"
+const rout = createBrowserRouter(
     [
       {
         path: "/",
@@ -20,12 +19,24 @@ const App = () => {
 
           {
             path: "/product",
-            element: <Product />
+            element: <Product />,
+            loader: async () => {
+              const response = await fetch(apiUrl)
+
+              if (!response.ok) {
+                throw new Error("Failed to fetch products")
+              }
+
+              return response.json()
+            }
           }
         ]
       }
     ]
   )
+
+const App = () => {
+  
   return (
     <>
       <RouterProvider router={rout} />
