@@ -3,18 +3,22 @@ import { useLoaderData } from 'react-router-dom'
 
 const Product = () => {
 
-  const data= useLoaderData()
+  const data = useLoaderData()
   console.log(data)
 
   return (
-    <div className='bg-orange-600'>
-      {data.map((product)=>{
+    <div className="bg-black grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 p-4">
+
+      {data.map((product) => {
         return (
-        <div key={product.id}>
-          <h1>{product.title}</h1>
-          <p>{product.price}</p>
-          <p>{product.description}</p>
-        </div>)
+          <div
+            key={product.id}
+            className="w-60 min-h-90 p-4 rounded-xl shadow-md bg-gray-700 text-white flex flex-col gap-5 justify-between">
+            <img src={product.image} className="w-full h-48 object-contain" />
+            <div className='font-bold line-clamp-2'>{product.title}</div>
+            <div><span className='bg-green-600 rounded-[5px] p-0.5'>⭐{product.rating.rate}</span> | {product.rating.count}</div>
+            <p className='font-semibold'>$ {product.price.toFixed(2)}</p>
+          </div>)
       })}
     </div>
   )
