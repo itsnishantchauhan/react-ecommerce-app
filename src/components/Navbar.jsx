@@ -14,6 +14,11 @@ const Navbar = () => {
                 return `text-lg font-semibold hover:text-blue-500 ${isActive ? "text-blue-600" : ""
                     }`
             }}>Product</NavLink>
+
+            <NavLink to="/buylater" className={({ isActive }) => {
+                return `text-lg font-semibold hover:text-blue-500 ${isActive ? "text-blue-600" : ""
+                    }`
+            }}>BuyLater</NavLink>
         </div>
     )
 }

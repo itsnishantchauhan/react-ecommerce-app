@@ -1,10 +1,9 @@
-import React from 'react'
-import Navbar from './components/Navbar'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import Home from "./components/Home"
 import Product from "./components/Product"
 import Layout from './components/Layout'
 import ProductDetail from './components/ProductDetail'
+import BuyLater from './components/BuyLater'
 
 const apiUrl = "https://fakestoreapi.com"
 
@@ -45,6 +44,11 @@ const rt = createBrowserRouter(
 
             return response.json()
           }
+        },
+
+        {
+          path: "/buylater",
+          element: <BuyLater/>
         }
 
       ]

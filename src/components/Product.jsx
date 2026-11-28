@@ -1,7 +1,5 @@
-import React from 'react'
 import { useLoaderData } from 'react-router-dom'
 import { Link } from 'react-router-dom'
-import Loader from './Loader'
 
 const Product = () => {
 
@@ -21,6 +19,8 @@ const Product = () => {
               <div className='font-bold line-clamp-2 hover:text-blue-500'>{product.title}</div>
               <div><span className='bg-green-600 rounded-[5px] p-0.5'>⭐{product.rating.rate}</span> | {product.rating.count}</div>
               <p className='font-semibold'>$ {product.price.toFixed(2)}</p>
+
+
             </div>
             
           </Link>)
