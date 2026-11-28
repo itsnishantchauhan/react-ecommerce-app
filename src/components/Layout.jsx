@@ -1,12 +1,15 @@
 import React from 'react'
 import Navbar from './Navbar'
-import { Outlet } from 'react-router-dom'
+import { Outlet, useNavigation } from 'react-router-dom'
+import Loader from './Loader'
 
 const Layout = () => {
+  const navigation= useNavigation()
+
   return (
     <div>
       <Navbar/>
-      <Outlet/>
+      {navigation.state === "loading" ? <Loader /> : <Outlet />}
     </div>
   )
 }
