@@ -1,16 +1,53 @@
-# React + Vite
+# React E-commerce App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based e-commerce frontend that displays products, provides individual product detail pages, and includes an Add to Cart feature with a cart count shared across components.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Fetches product data from the Fake Store API.
+- Displays a product listing with product images, titles, prices, and ratings.
+- Opens a dedicated detail page for each product.
+- Add to Cart button updates the shared cart count.
+- Uses a loading indicator while route data is loading.
+- Includes a Buy Later page that displays the total number of items added to the cart.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Tailwind CSS
+- DaisyUI
+- React Router
+- React Context API
+- JavaScript
+- Fake Store API
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/itsnishantchauhan/react-ecommerce-app.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd react-ecommerce-app
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## API
+
+Product data is fetched from the [Fake Store API](https://fakestoreapi.com/).
